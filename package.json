@@ -1,0 +1,11 @@
+{
+  "scripts": {
+    "postinstall": "prisma generate"
+  },
+  "devDependencies": {
+    "typescript": "5.9.3",
+    "@tailwindcss/postcss": "^4.0.0",
+    "postcss": "^8.0.0",
+    "autoprefixer": "^10.0.0"
+  }
+}
